@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+venv_tracking/
+.venv/
+
+# Confidential files
+.env
+.env.*
+*.pem
+*.key
+.ssh/
+
+# AI models
+*.pt
+*.engine
+*.onnx
+
+# Local datasets and results
+data/*.csv
+resultats/*.json
+graphiques/*.png
+
+# Temporary files
+*.log
+*.tmp
